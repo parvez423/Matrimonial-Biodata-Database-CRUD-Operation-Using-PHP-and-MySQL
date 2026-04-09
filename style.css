@@ -1,0 +1,284 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+  background: linear-gradient(125deg, #f9e7ef 0%, #f1dbe6 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.8rem;
+}
+
+.biodata-card {
+  max-width: 900px;
+  width: 100%;
+  background: #fffffffa;
+  backdrop-filter: blur(2px);
+  border-radius: 2.2rem;
+  box-shadow: 0 30px 45px rgba(115, 55, 85, 0.18), 0 10px 20px rgba(0, 0, 0, 0.05);
+  padding: 2.2rem 2.8rem;
+  border: 1px solid #ffd9e8;
+}
+
+h1 {
+  font-size: 2.4rem;
+  font-weight: 500;
+  color: #5f2f48;
+  border-left: 8px solid #cf8eb0;
+  padding-left: 1.5rem;
+  margin-bottom: 0.3rem;
+  letter-spacing: -0.5px;
+}
+
+.subhead {
+  font-size: 1rem;
+  color: #9b6580;
+  margin-bottom: 2rem;
+  margin-top: 0.2rem;
+  padding-left: 2.1rem;
+  border-bottom: 1px solid #f0c7db;
+  padding-bottom: 0.7rem;
+  font-style: normal;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.1rem 2rem;
+}
+
+.full-width {
+  grid-column: span 2;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 0.4rem;
+}
+
+label {
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 0.2px;
+  color: #512e44;
+  margin-bottom: 5px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+label i {
+  color: #b37092;
+  font-style: normal;
+  font-size: 1.1rem;
+}
+
+input, select, textarea {
+  background: white;
+  border: 2px solid #f5dae7;
+  border-radius: 24px;
+  padding: 0.7rem 1.3rem;
+  font-size: 0.95rem;
+  outline: none;
+  transition: 0.15s;
+  color: #2e1b26;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #c56b99;
+  box-shadow: 0 0 0 4px rgba(197, 107, 153, 0.12);
+}
+
+input.error, select.error, textarea.error {
+  border-color: #c23b6f;
+  background-color: #fff2f8;
+}
+
+.error-message {
+  color: #b02d60;
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-top: 5px;
+  margin-left: 14px;
+  min-height: 18px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.error-message::before {
+  content: "⚠️";
+  font-size: 0.7rem;
+  opacity: 0.9;
+}
+
+.radio-group {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  background: #fdf4f9;
+  padding: 0.45rem 1.4rem;
+  border-radius: 40px;
+  border: 2px solid #f5dae7;
+  transition: all 0.2s ease;
+}
+
+.radio-group.error-group {
+  border: 2px solid #c23b6f;
+  background: #ffebf2;
+  padding: 0.45rem 1.4rem;
+}
+
+.radio-option {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 500;
+  color: #5f3a4f;
+}
+
+.radio-option input[type="radio"] {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid #c27ca2;
+  border-radius: 50%;
+  padding: 0;
+  margin: 0;
+  background: white;
+  transition: 0.1s;
+  cursor: pointer;
+}
+
+.radio-option input[type="radio"]:checked {
+  border: 5px solid #ad4a78;
+}
+
+.radio-option input[type="radio"]:focus {
+  outline: 2px solid #c56b99;
+  outline-offset: 2px;
+}
+
+button {
+  background: #a05078;
+  border: none;
+  color: white;
+  font-weight: 600;
+  font-size: 1.2rem;
+  padding: 0.85rem 2.2rem;
+  border-radius: 60px;
+  cursor: pointer;
+  transition: 0.2s;
+  box-shadow: 0 6px 14px rgba(150, 60, 100, 0.3);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 1px solid #fad1e6;
+}
+
+button:hover {
+  background: #883e64;
+  transform: scale(1.01);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+.button-group {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.reset-btn {
+  background: #e7d2df;
+  color: #532f44;
+  box-shadow: none;
+  font-size: 1.1rem;
+  padding: 0.7rem 2rem;
+}
+
+.reset-btn:hover {
+  background: #dbbdce;
+  color: #3d1f30;
+}
+
+.success-badge {
+  background: #e4f3ec;
+  color: #16623c;
+  padding: 0.5rem 1.5rem;
+  border-radius: 40px;
+  font-size: 1rem;
+  font-weight: 500;
+  border-left: 5px solid #1e804c;
+  margin-top: 1.2rem;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.success-badge.show {
+  opacity: 1;
+}
+
+hr {
+  border: none;
+  height: 2px;
+  background: linear-gradient(90deg, #fad6e8, #ffffff);
+  margin: 0.8rem 0 1rem;
+}
+
+/* Responsive design */
+@media (max-width: 700px) {
+  .biodata-card {
+    padding: 1.5rem;
+  }
+  
+  .form-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .full-width {
+    grid-column: span 1;
+  }
+  
+  h1 {
+    font-size: 1.8rem;
+  }
+  
+  .button-group {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .radio-group {
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 0.8rem;
+  }
+  
+  .biodata-card {
+    padding: 1.2rem;
+  }
+  
+  h1 {
+    font-size: 1.5rem;
+    padding-left: 1rem;
+  }
+}
